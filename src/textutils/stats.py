@@ -91,14 +91,14 @@ def summarize(text: str) -> dict:
             - "genomsnittlig_ordlangd": genomsnittlig ordlangd (float)
 
     Raises:
-        TypeError: Om text inte ar en strang.
+        TypeError: Om text inte ar en sträng.
     """
     if not isinstance(text, str):
-        raise TypeError(f"Forvantade en strang, fick {type(text).__name__}.")
+        raise TypeError(f"Forvantade en sträng, fick {type(text).__name__}.")
 
     return {
         "ord": word_count(text),
         "meningar": sentence_count(text),
         "tecken": len(text),
-        "genomsnittlig_ordlangd": average_word_length(text),
+        "genomsnittlig_ordlängd": average_word_length(text),
     }
