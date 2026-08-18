@@ -6,7 +6,7 @@ import re
 
 
 def word_count(text: str) -> int:
-    """Raknar antalet ord i en text.
+    """Räknar antalet ord i en text.
 
     Ord definieras som sekvenser av icke-mellanslags-tecken.
     En tom strang returnerar 0.
@@ -21,13 +21,13 @@ def word_count(text: str) -> int:
         TypeError: Om text inte ar en strang.
     """
     if not isinstance(text, str):
-        raise TypeError(f"Forvantade en strang, fick {type(text).__name__}.")
+        raise TypeError(f"Forvantade en sträng, fick {type(text).__name__}.")
 
     return len(text.split())
 
 
 def sentence_count(text: str) -> int:
-    """Raknar antalet meningar i en text.
+    """Räknar antalet meningar i en text.
 
     En mening raknas som en sekvens som avslutas med punkt, utropstecken
     eller frageTecken. Flera avslutande tecken i rad (t.ex. '...') raknas
@@ -54,7 +54,7 @@ def sentence_count(text: str) -> int:
 
 
 def average_word_length(text: str) -> float:
-    """Beraknar genomsnittlig ordlangd i en text.
+    """Beräknar genomsnittlig ordlangd i en text.
 
     Args:
         text: Texten som skall analyseras.
@@ -67,7 +67,7 @@ def average_word_length(text: str) -> float:
         TypeError: Om text inte ar en strang.
     """
     if not isinstance(text, str):
-        raise TypeError(f"Forvantade en strang, fick {type(text).__name__}.")
+        raise TypeError(f"Förvantade en sträng, fick {type(text).__name__}.")
 
     ord_lista = text.split()
     if not ord_lista:
@@ -78,7 +78,7 @@ def average_word_length(text: str) -> float:
 
 
 def summarize(text: str) -> dict:
-    """Returnerar en sammanstalld textanalys som en ordbok.
+    """Returnerar en sammanställd textanalys som en ordbok.
 
     Args:
         text: Texten som skall analyseras.
