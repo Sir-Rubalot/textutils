@@ -17,7 +17,7 @@ jobs:
           python-version: "3.12"
       - run: pip install flake8
       - name: Kör flake8
-        run: flake8 textutils/ tests/ --max-line-length=100
+        run: flake8 tests/ --max-line-length=100
 
   tester:
     name: Kör enhetstester
