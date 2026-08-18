@@ -68,7 +68,7 @@ def truncate_slug(slug: str, max_length: int = 50) -> str:
         ValueError: Om max_length ar mindre an 1.
     """
     if max_length < 1:
-        raise ValueError("max_length maste vara minst 1.")
+        raise ValueError("max_length måste vara minst 1.")
 
     if len(slug) <= max_length:
         return slug
