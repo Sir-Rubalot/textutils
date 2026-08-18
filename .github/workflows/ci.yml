@@ -27,4 +27,5 @@ jobs:
         run: pytest tester/ -v --tb=short
 
       - name: Visa kodtäckning
-        run: pytest tester/ --cov=kalkylator --cov-report=term-missing
+        run: pytest tester/ --cov=password --cov-report=term-missing
+        
