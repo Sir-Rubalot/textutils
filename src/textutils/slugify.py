@@ -59,13 +59,13 @@ def truncate_slug(slug: str, max_length: int = 50) -> str:
 
     Args:
         slug: En giltig slug (gemener, bindestreck, siffror).
-        max_length: Max antal tecken. Standard ar 50.
+        max_length: Max antal tecken. Standard är 50.
 
     Returns:
         En kortad slug som inte avslutas med bindestreck.
 
     Raises:
-        ValueError: Om max_length ar mindre an 1.
+        ValueError: Om max_length är mindre an 1.
     """
     if max_length < 1:
         raise ValueError("max_length måste vara minst 1.")
