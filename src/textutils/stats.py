@@ -94,7 +94,7 @@ def summarize(text: str) -> dict:
         TypeError: Om text inte ar en sträng.
     """
     if not isinstance(text, str):
-        raise TypeError(f"Forvantade en sträng, fick {type(text).__name__}.")
+        raise TypeError(f"Förvantade en sträng, fick {type(text).__name__}.")
 
     return {
         "ord": word_count(text),
