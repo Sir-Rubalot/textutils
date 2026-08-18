@@ -28,13 +28,13 @@ def check_strength(password: str) -> str:
         4. Specialtecken (!@#$ osv.)
 
     Args:
-        password: Losenordet som skall bedommas.
+        password: Lösenordet som skall bedommas.
 
     Returns:
         En av konstanterna WEAK, MEDIUM, STRONG eller VERY_STRONG.
 
     Raises:
-        TypeError: Om password inte ar en strang.
+        TypeError: Om password inte är en strang.
     """
     if not isinstance(password, str):
         raise TypeError(f"Forvantade en strang, fick {type(password).__name__}.")
