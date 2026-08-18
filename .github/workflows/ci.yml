@@ -24,8 +24,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Kör testerna
-        run: pytest tester/ -v --tb=short
+        run: pytest tests/ -v --tb=short
 
       - name: Visa kodtäckning
-        run: pytest tester/ --cov=password --cov-report=term-missing
-        
+        run: pytest tests/ --cov=password --cov-report=term-missing
