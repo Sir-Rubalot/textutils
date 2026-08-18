@@ -88,7 +88,7 @@ def summarize(text: str) -> dict:
             - "ord": antal ord (int)
             - "meningar": antal meningar (int)
             - "tecken": antal tecken inklusive mellanslag (int)
-            - "genomsnittlig_ordlangd": genomsnittlig ordlangd (float)
+            - "genomsnittlig_ordlängd": genomsnittlig ordlängd (float)
 
     Raises:
         TypeError: Om text inte ar en sträng.
